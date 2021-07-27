@@ -6,4 +6,4 @@
 
 # Table of contents
 
-1. Branching Strategy
+1. [Branching Strategy](https://github.com/AEDRA-TG/AEDRA/wiki/Branching-Strategy)
