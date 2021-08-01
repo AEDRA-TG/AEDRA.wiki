@@ -48,5 +48,14 @@ When doing line breaks separate by comma or by points accordingly, the new lines
 
 | Valid variable names | Invalid variable names |
 | ------------- | ------------- |
-| Contenido de la celda  | Contenido de la celda  |
-| Contenido de la celda  | Contenido de la celda  |
+| peopleNumber  | PeopleNumber  |
+| librariesAmount  | cantLib  |
+| usersEmail| uSeRsEmAiL  |
+
+* **Method names:** Camel case starting with lower case, always start methods with a verb and avoid abbreviations. All method names must be self-explanatory.
+
+| Valid method names | Invalid method names |
+| ------------- | ------------- |
+| getAge() | age() |
+| calculateDistance() | calcDist() |
+| findUser() | FindUser() |
