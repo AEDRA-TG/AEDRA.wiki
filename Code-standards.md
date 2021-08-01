@@ -1,27 +1,37 @@
 # Code Standards
 
-## Introduction 
-
 This document is the C# coding standard that will be applied to develop AEDRA project.
 
-**Braces placement:** the opening brace ( { ) should be placed at the end of the line immediately preceding the block of code it contains. Example: 
+### Indentation
+One tab (4 spaces)
 
-***
+### Braces placement
+The opening brace ( { ) should be placed at the end of the line immediately preceding the block of code it contains. Example: 
 
-_Braces placement_
-```csharp
-public void function(){
+> Braces placement
+>```csharp
+>public void function(){
+>
+>}
+>```
 
-}
-```
+>Conditional braces placement
+>```csharp
+>if ( condition ) {
+>    return true;
+>} else {
+>    return false;
+>}
+>```
+
+### Wrapping lines
+When doing line breaks separate by comma or by points accordingly, the new lines should be aligned 1 tab space to the right.
+
+> Line break (Points)
+>```csharp 
+>myMethodInvocation( myParemeter, mySecondParameter)
+>    .findBy( myValue )
+>    .sort();
+>```
 
 
-***
-_Conditional braces placement_
-```csharp
-if ( condition ) {
-    return true;
-} else {
-    return false;
-}
-```
