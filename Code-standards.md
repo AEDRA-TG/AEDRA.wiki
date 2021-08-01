@@ -59,3 +59,21 @@ When doing line breaks separate by comma or by points accordingly, the new lines
 | getAge() | age() |
 | calculateDistance() | calcDist() |
 | findUser() | FindUser() |
+
+
+* **Naming classes:** Camel case starting with upper case, the class name should start with a noun. Example: UniversityStudent.
+* **Naming files:** All files created by the team must use camel case starting with upper case. Examples: StudentInput.txt, ChromeDriver.exe.
+* **Naming packages:** Package names should start with com.prodigious.careers, and every package name uses this prefix followed by a dot (.) and the package name. Examples:
+    * com.prodigious.careers.controllers 
+    * com.prodigious.careers.model
+    * com.prodigious.careers.tests
+* **Commas:** After each comma, there should be a blank space. Example: myFunction(int a, String b, int c)
+* **Comments:** 
+    * Methods: Minimum required comments for each method Description, parameters, return. Do not comment getters, setters and default constructors. 
+    * Classes: For classes document a brief description of the class purpose.
+    * Inside code methods: Comment complex and multi-step methods, with brief one-line comments. Try to avoid block comments inside the code. 
+* **Coding practices to avoid:**
+    * Avoid using Thread.sleep.
+    * Avoid using break statements in while loops.
+    * Avoid using the “continue” keyword.
+    * Avoid using if, while, etc without braces when there are one line blocks.
