@@ -63,10 +63,7 @@ When doing line breaks separate by comma or by points accordingly, the new lines
 
 * **Naming classes:** Camel case starting with upper case, the class name should start with a noun. Example: UniversityStudent.
 * **Naming files:** All files created by the team must use camel case starting with upper case. Examples: StudentInput.txt, ChromeDriver.exe.
-* **Naming packages:** Package names should start with com.prodigious.careers, and every package name uses this prefix followed by a dot (.) and the package name. Examples:
-    * com.prodigious.careers.controllers 
-    * com.prodigious.careers.model
-    * com.prodigious.careers.tests
+* **Naming folders:** Folder names should start with lower case and use camel case. Examples: model, view and controller. 
 * **Commas:** After each comma, there should be a blank space. Example: myFunction(int a, String b, int c)
 * **Comments:** 
     * Methods: Minimum required comments for each method Description, parameters, return. Do not comment getters, setters and default constructors. 
