@@ -34,4 +34,19 @@ When doing line breaks separate by comma or by points accordingly, the new lines
 >    .sort();
 >```
 
+> Line break (Commas)
+>```csharp 
+>myClassConstructor( thisIsAlongParameter, thisIsAlongParameter,
+>    thisIsAlongParameter, thisIsAlongParameter);
+>```
 
+### Naming conventions
+
+* **Constants:** upper case letters, with an underscore for many words. Examples: PI, EARTH_RADIUS 
+* **Variable names:** Camel case starting with lower case, avoid abbreviations. All variable names must be self-explanatory
+
+
+| Valid variable names | Invalid variable names |
+| ------------- | ------------- |
+| Contenido de la celda  | Contenido de la celda  |
+| Contenido de la celda  | Contenido de la celda  |
