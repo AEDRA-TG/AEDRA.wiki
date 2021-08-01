@@ -66,7 +66,7 @@ When doing line breaks separate by comma or by points accordingly, the new lines
 * **Naming folders:** Folder names should start with lower case and use camel case. Examples: model, view and controller. 
 * **Commas:** After each comma, there should be a blank space. Example: myFunction(int a, string b, int c)
 * **Comments:** 
-    * Methods: Minimum required comments for each method Description, parameters, return. Do not comment getters, setters and default constructors. 
+    * Methods: Minimum required comments for each method are Description, parameters and return. Do not comment getters, setters and default constructors. 
     * Classes: For classes document a brief description of the class purpose.
     * Inside code methods: Comment complex and multi-step methods, with brief one-line comments. Try to avoid block comments inside the code. 
 * **Coding practices to avoid:**
