@@ -45,15 +45,15 @@ When doing line breaks separate by comma or by points accordingly, the new lines
 |:--------------------------|:-----------|:-------|:-------------|:------------|:-------------------------|
 | Namespace name            | PascalCase | Yes    | No           | No          | using **System**;        |
 | Class name                | PascalCase | No     | No           | No          | **Node**                     |
-| Constructor name          | PascalCase | No     | No           | No          | **Node()**                   |
-| Method name               | PascalCase | Yes    | No           | No          | **AddNode()**                |
-| Method arguments          | camelCase  | Yes    | Yes          | No          | AddNode(int num)         |     
-| Local variables           | camelCase  | Yes    | Yes          | No          | int num;                 |
-| Constants name            | PascalCase | No     | No           | No          | int NodeRadius;          |
-| Field name                | camelCase  | Yes    | Yes          | Yes         | Node _leftChild;         |
-| Properties name           | PascalCase | Yes    | Yes          | No          | int Num {get; set;}      |
-| Delegate name             | PascalCase | No     | Yes          | No          | delegate int Function(); |
-| Enum type name            | PascalCase | Yes    | No           | No          |
+| Constructor name          | PascalCase | No     | No           | No          | **Node**()                  |
+| Method name               | PascalCase | Yes    | No           | No          | **AddNode**()                |
+| Method arguments          | camelCase  | Yes    | Yes          | No          | AddNode(int **num**)    |     
+| Local variables           | camelCase  | Yes    | Yes          | No          | int **num;**                 |
+| Constants name            | PascalCase | No     | No           | No          | int **NodeRadius;**         |
+| Field name                | camelCase  | Yes    | Yes          | Yes         | Node **_leftChild;**         |
+| Properties name           | PascalCase | Yes    | Yes          | No          | int **Num** {get; set;}      |
+| Delegate name             | PascalCase | No     | Yes          | No          | delegate int **Function**(); |
+| Enum type name            | PascalCase | Yes    | No           | No          | enum **TreeType** |
 
 * **Constants:** upper case letters, with an underscore for many words. Examples: PI, EARTH_RADIUS 
 * **Variable names:** Camel case starting with lower case, avoid abbreviations. All variable names must be self-explanatory
