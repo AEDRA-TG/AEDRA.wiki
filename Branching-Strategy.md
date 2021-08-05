@@ -20,11 +20,11 @@ This page describes the branch strategy to be used on the repository of the AEDR
 ## Branch naming convention
 
 * #### Feature per Jira:
-_feature/\<_sprint_>\_\<featureName>\_\<_userStoryID_>
+feature/\<_sprint_>\_\<featureName>\_\<_userStoryID_>
 
-_configuration/\<_sprint_>\_\<_userStoryID_>
+configuration/\<_sprint_>\_\<_userStoryID_>
 
-_bugFix/\<_sprint_>\_\<featureName>\_\<_userStoryID_>
+bugFix/\<_sprint_>\_\<featureName>\_\<_userStoryID_>
 
 ***
 
