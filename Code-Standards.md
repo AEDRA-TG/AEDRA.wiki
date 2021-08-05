@@ -21,6 +21,11 @@ One tab (4 spaces)
 | Delegate name             | PascalCase | No     | Yes          | No          | delegate int **Function**(); |
 | Enum type name            | PascalCase | Yes    | No           | No          | enum **TreeType**            |
 
+> Notes:
+> * Namespace is package equivalent
+> * A Field is a private attribute without getters and setters 
+> * A Property is an attribute with getters and setters 
+
 ### Braces placement
 The opening brace ( { ) should be placed at the end of the line immediately preceding the block of code it contains. Example: 
 
