@@ -17,6 +17,7 @@ One tab (4 spaces)
 | Local variables           | camelCase  | Yes    | Yes          | No          | int **num;**                 |
 | Constants name            | PascalCase | No     | No           | No          | int **NodeRadius;**          |
 | Field name                | camelCase  | Yes    | Yes          | Yes         | Node **_leftChild;**         |
+| Public members            | PascalCase | Yes    | Yes          | No          | [SerializeField] public int **Num;** |         |
 | Properties name           | PascalCase | Yes    | Yes          | No          | int **Num** {get; set;}      |
 | Delegate name             | PascalCase | No     | Yes          | No          | delegate int **Function**(); |
 | Enum type name            | PascalCase | Yes    | No           | No          | enum **TreeType**            |
