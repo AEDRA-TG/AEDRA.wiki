@@ -5,6 +5,22 @@ This document is the C# coding standard that will be applied to develop AEDRA pr
 ### Indentation
 One tab (4 spaces)
 
+### Naming conventions
+| Object Name               | Notation   | Plural | Abbreviation | Underscores | Equivalent                   |
+|:--------------------------|:-----------|:-------|:-------------|:------------|:-----------------------------|
+| Namespace name            | PascalCase | Yes    | No           | No          | using **System**;            |
+| Files and folders         | PascalCase | Yes    | No           | No          | MenuIcon.png                 |
+| Class name                | PascalCase | No     | No           | No          | **Node**                     |
+| Constructor name          | PascalCase | No     | No           | No          | **Node**()                   |
+| Method name               | PascalCase | Yes    | No           | No          | **AddNode**()                |
+| Method arguments          | camelCase  | Yes    | Yes          | No          | AddNode(int **num**)         |     
+| Local variables           | camelCase  | Yes    | Yes          | No          | int **num;**                 |
+| Constants name            | PascalCase | No     | No           | No          | int **NodeRadius;**          |
+| Field name                | camelCase  | Yes    | Yes          | Yes         | Node **_leftChild;**         |
+| Properties name           | PascalCase | Yes    | Yes          | No          | int **Num** {get; set;}      |
+| Delegate name             | PascalCase | No     | Yes          | No          | delegate int **Function**(); |
+| Enum type name            | PascalCase | Yes    | No           | No          | enum **TreeType**            |
+
 ### Braces placement
 The opening brace ( { ) should be placed at the end of the line immediately preceding the block of code it contains. Example: 
 
@@ -40,26 +56,8 @@ When doing line breaks separate by comma or by points accordingly, the new lines
 >    thisIsAlongParameter, thisIsAlongParameter);
 >```
 
-### Naming conventions
-| Object Name               | Notation   | Plural | Abbreviation | Underscores | Equivalent               |
-|:--------------------------|:-----------|:-------|:-------------|:------------|:-------------------------|
-| Namespace name            | PascalCase | Yes    | No           | No          | using **System**;        |
-| Files and folders         | PascalCase | Yes    | No           | No          | MenuIcon.png             |
-| Class name                | PascalCase | No     | No           | No          | **Node**                     |
-| Constructor name          | PascalCase | No     | No           | No          | **Node**()                  |
-| Method name               | PascalCase | Yes    | No           | No          | **AddNode**()                |
-| Method arguments          | camelCase  | Yes    | Yes          | No          | AddNode(int **num**)         |     
-| Local variables           | camelCase  | Yes    | Yes          | No          | int **num;**                 |
-| Constants name            | PascalCase | No     | No           | No          | int **NodeRadius;**          |
-| Field name                | camelCase  | Yes    | Yes          | Yes         | Node **_leftChild;**         |
-| Properties name           | PascalCase | Yes    | Yes          | No          | int **Num** {get; set;}      |
-| Delegate name             | PascalCase | No     | Yes          | No          | delegate int **Function**(); |
-| Enum type name            | PascalCase | Yes    | No           | No          | enum **TreeType** |
-
-
-
-
-### Commas: After each comma, there should be a blank space. Example: myFunction(int a, string b, int c)
+### Commas: 
+After each comma, there should be a blank space. Example: myFunction(int a, string b, int c)
 ### Comments:
 * Methods: Minimum required comments for each method are Description, parameters and return. Do not comment getters, setters and default constructors. 
 * Classes: For classes document a brief description of the class purpose.
