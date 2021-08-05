@@ -6,7 +6,7 @@ This document is the C# coding standard that will be applied to develop AEDRA pr
 One tab (4 spaces)
 
 ### Naming conventions
-| Object Name               | Notation   | Plural | Abbreviation | Underscores | Equivalent                   |
+| Object Name               | Notation   | Plural | Abbreviation | Underscores | Example                      |
 |:--------------------------|:-----------|:-------|:-------------|:------------|:-----------------------------|
 | Namespace name            | PascalCase | Yes    | No           | No          | using **System**;            |
 | Files and folders         | PascalCase | Yes    | No           | No          | MenuIcon.png                 |
