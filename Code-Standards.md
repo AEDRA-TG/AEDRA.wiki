@@ -32,7 +32,8 @@ The opening brace ( { ) should be placed at the end of the line immediately prec
 
 > Braces placement
 >```csharp
->public void function(){
+>public void function()
+> {
 >
 >}
 >```
