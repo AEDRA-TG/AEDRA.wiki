@@ -1,6 +1,6 @@
 # AEDRA
 
-### Aprendizaje de estructuras de dato mediado realidad aumentada
+### Aprendizaje de estructuras de datos mediado realidad aumentada
 
 ***
 
